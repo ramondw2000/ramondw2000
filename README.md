@@ -85,11 +85,14 @@ Scrum · Git workflow with PRs and issues · GitHub Actions release automation �
 ```
 
 <!-- projects:start -->
-- **intertwinedroots**: Privacy-first family tree site where researchers build their own tree and, if they choose to, link it into one shared world tree.
 - **ROM-Manager**: Windows app that keeps track of your ROM collection and goes online to find out whether there's a newer version of each game or romhack, and whether updating would break your save.
+- **intertwinedroots**: Privacy-first family tree site where researchers build their own tree and, if they choose to, link it into one shared world tree.
+- **WhatsApp Archive Downloader**: Small Android app that saves WhatsApp chat exports to a folder you choose, ready to copy to your computer and open there.
 - **[Cropsmith](https://cropsmith.vercel.app/)**: Browser-based tool for cropping images, entirely client-side. No accounts, no server, no uploads.
-- **[Whatsapp archive viewer](https://github.com/ramondw2000/whatsapp-archive-viewer-pc)**: Desktop app for viewing exported WhatsApp chat archives, built with Tauri (Rust + TypeScript).
+- **[WhatsApp Archive Viewer](https://github.com/ramondw2000/whatsapp-archive-viewer-pc)**: Desktop app for viewing exported WhatsApp chat archives, built with Tauri (Rust + TypeScript).
+- **DevToGo**: Your developer home for Windows, Linux and Android: projects, notes, servers and secrets in one encrypted place, handing the coding itself to the AI apps you already use.
 - **[Team-404: RestaurantApp / MolvenoCLI](https://github.com/ramondw2000/Team-404-Restaurant-App)**: Full-stack restaurant management system for daily restaurant operations, built with Laravel and Livewire.
+- **Our-Secrets**: Private messaging app for exactly two paired Android devices, end-to-end encrypted and routed only over Tor.
 - **The-Judo-Technique-Archive**: A comprehensive reference guide for judo techniques, built with Laravel and Tailwind CSS. Standing and ground techniques are each equipped with a video, written explanation, and the original Japanese name with its meaning.
 - **chat-archive-tui**: A terminal tool for browsing exported chat logs from the chat apps people actually use, with support for WhatsApp Archive Viewer's native export format.
 <!-- projects:end -->
