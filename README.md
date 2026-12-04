@@ -85,8 +85,8 @@ Scrum · Git workflow with PRs and issues · GitHub Actions release automation �
 ```
 
 <!-- projects:start -->
-- **ROM-Manager**: Windows app that keeps track of your ROM collection and goes online to find out whether there's a newer version of each game or romhack, and whether updating would break your save.
 - **intertwinedroots**: Privacy-first family tree site where researchers build their own tree and, if they choose to, link it into one shared world tree.
+- **ROM-Manager**: Windows app that keeps track of your ROM collection and goes online to find out whether there's a newer version of each game or romhack, and whether updating would break your save.
 - **WhatsApp Archive Downloader**: Small Android app that saves WhatsApp chat exports to a folder you choose, ready to copy to your computer and open there.
 - **[Cropsmith](https://cropsmith.vercel.app/)**: Browser-based tool for cropping images, entirely client-side. No accounts, no server, no uploads.
 - **[WhatsApp Archive Viewer](https://github.com/ramondw2000/whatsapp-archive-viewer-pc)**: Desktop app for viewing exported WhatsApp chat archives, built with Tauri (Rust + TypeScript).
