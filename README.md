@@ -85,15 +85,15 @@ Scrum · Git workflow with PRs and issues · GitHub Actions release automation �
 ```
 
 <!-- projects:start -->
-- **intertwinedroots**: Privacy-first family tree site where researchers build their own tree and, if they choose to, link it into one shared world tree.
-- **ROM-Manager**: Windows app that keeps track of your ROM collection and goes online to find out whether there's a newer version of each game or romhack, and whether updating would break your save.
+- **IntertwinedRoots**: A family tree site where privacy comes first. Researchers build their own tree and can, if they choose, link it into one shared world tree.
+- **ROM Manager**: Windows app that keeps track of your ROM collection and goes online to find out whether there's a newer version of each game or romhack, and whether updating would break your save.
 - **WhatsApp Archive Downloader**: Small Android app that saves WhatsApp chat exports to a folder you choose, ready to copy to your computer and open there.
 - **[Cropsmith](https://cropsmith.vercel.app/)**: Browser-based tool for cropping images, entirely client-side. No accounts, no server, no uploads.
 - **[WhatsApp Archive Viewer](https://github.com/ramondw2000/whatsapp-archive-viewer-pc)**: Desktop app for viewing exported WhatsApp chat archives, built with Tauri (Rust + TypeScript).
-- **DevToGo**: Your developer home for Windows, Linux and Android: projects, notes, servers and secrets in one encrypted place, handing the coding itself to the AI apps you already use.
-- **[Team-404: RestaurantApp / MolvenoCLI](https://github.com/ramondw2000/Team-404-Restaurant-App)**: Full-stack restaurant management system for daily restaurant operations, built with Laravel and Livewire.
-- **Our-Secrets**: Private messaging app for exactly two paired Android devices, end-to-end encrypted and routed only over Tor.
-- **The-Judo-Technique-Archive**: A comprehensive reference guide for judo techniques, built with Laravel and Tailwind CSS. Standing and ground techniques are each equipped with a video, written explanation, and the original Japanese name with its meaning.
+- **DevToGo**: An app for Windows, Linux and Android that keeps projects, notes, servers and secrets in one encrypted place. It hands the coding itself to the AI tools you already use.
+- **[Team-404: RestaurantApp / MolvenoCLI](https://github.com/ramondw2000/Team-404-Restaurant-App)**: A restaurant management system for daily operations, built with Laravel and Livewire by a four-person team during the Capgemini track. MolvenoCLI packs the whole app into one native binary.
+- **Our Secrets**: Private messaging app for exactly two paired Android devices, end-to-end encrypted and routed only over Tor.
+- **The Judo Technique Archive**: A reference site for judo techniques and their history, built with Laravel and Tailwind CSS. It has 107 technique pages, each with a video or photo and the Japanese name and its meaning. Every claim comes with sources, including for techniques no longer allowed in competition.
 - **chat-archive-tui**: A terminal tool for browsing exported chat logs from the chat apps people actually use, with support for WhatsApp Archive Viewer's native export format.
 <!-- projects:end -->
 - **[cv_website](https://ramon-de-wilde.dev)**: my portfolio/CV app (closed source), with a Dutch/English toggle and a downloadable PDF CV. Next.js on Vercel, Supabase, a scale-to-zero Docker runner on Render for live project demos.
