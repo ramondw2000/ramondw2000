@@ -8,18 +8,18 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=IBM+Plex+Mono&weight=500&size=24&duration=2200&pause=1200&color=B268F3&center=false&vCenter=true&width=620&height=42&lines=Full-stack+developer%2C+Netherlands;Laravel+backends+to+AI-assisted+tooling;git+commit+-m+%27ship+it%27">
-    <img src="https://readme-typing-svg.demolab.com/?font=IBM+Plex+Mono&weight=500&size=24&duration=2200&pause=1200&color=7E22CE&center=false&vCenter=true&width=620&height=42&lines=Full-stack+developer%2C+Netherlands;Laravel+backends+to+AI-assisted+tooling;git+commit+-m+%27ship+it%27" alt="Full-stack developer, Netherlands">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=IBM+Plex+Mono&weight=500&size=24&duration=2200&pause=1200&color=B268F3&center=false&vCenter=true&width=620&height=42&lines=Software+engineer%2C+Netherlands;Web+apps+to+CLI+tools+in+Rust;git+commit+-m+%27ship+it%27">
+    <img src="https://readme-typing-svg.demolab.com/?font=IBM+Plex+Mono&weight=500&size=24&duration=2200&pause=1200&color=7E22CE&center=false&vCenter=true&width=620&height=42&lines=Software+engineer%2C+Netherlands;Web+apps+to+CLI+tools+in+Rust;git+commit+-m+%27ship+it%27" alt="Software engineer, Netherlands">
   </picture>
 </p>
 
-Full-stack developer based in the Netherlands. I build web apps end-to-end, from Laravel backends to AI-assisted tooling, and I like taking projects from idea to something people can actually use. AI assistance helps me pick up new languages and frameworks fast, like Rust, Kotlin and Next.js, in my own projects.
+Software engineer based in the Netherlands. I build software end-to-end, from web apps to CLI tools in Rust, and I like taking projects from idea to something people can actually use. AI assistance helps me pick up new languages and frameworks fast, like Rust, Kotlin and Next.js, in my own projects.
 
 ```
 ~/status
 ```
 
-Open to full-stack developer opportunities
+Open to software engineering opportunities
 
 ```
 ~/stack
