@@ -85,15 +85,15 @@ Scrum · Git workflow with PRs and issues · GitHub Actions release automation �
 ```
 
 <!-- projects:start -->
+- **Our Secrets**: Messaging for exactly two paired Android phones, end-to-end encrypted and routed only over Tor.
+- **IntertwinedRoots**: A family tree site where privacy comes first. Build your tree and link it to a shared world tree.
+- **chat-archive-tui**: Browse exported chat logs from your terminal, including WhatsApp Archive Viewer's own export format.
+- **[Cropsmith](https://cropsmith.vercel.app/)**: Crops images right in your browser, with no account and no server. Nothing gets uploaded.
 - **WhatsApp Archive Downloader**: Android app that saves WhatsApp chat exports to a folder you pick, ready to open on your PC.
 - **ROM Manager**: Finds newer versions of your ROMs and romhacks, and tells you if updating would break your save.
-- **Our Secrets**: Messaging for exactly two paired Android phones, end-to-end encrypted and routed only over Tor.
 - **[WhatsApp Archive Viewer](https://github.com/ramondw2000/whatsapp-archive-viewer-pc)**: Desktop app for reading your exported WhatsApp chats, built with Tauri.
-- **IntertwinedRoots**: A family tree site where privacy comes first. Build your tree and link it to a shared world tree.
 - **DevToGo**: An encrypted hub for your projects and secrets. Deploy your setup anywhere and plan ideas with AI.
-- **chat-archive-tui**: Browse exported chat logs from your terminal, including WhatsApp Archive Viewer's own export format.
 - **The Judo Technique Archive**: 107 judo techniques with video, Japanese name and sources, including ones banned in competition.
-- **[Cropsmith](https://cropsmith.vercel.app/)**: Crops images right in your browser, with no account and no server. Nothing gets uploaded.
 - **[Team-404: RestaurantApp / MolvenoCLI](https://github.com/ramondw2000/Team-404-Restaurant-App)**: Restaurant management system by a team of four in the Capgemini track, also shipped as one binary.
 <!-- projects:end -->
 - **[cv_website](https://ramon-de-wilde.dev)**: my portfolio/CV app (closed source), with a Dutch/English toggle and a downloadable PDF CV. Next.js on Vercel, Supabase, a scale-to-zero Docker runner on Render for live project demos.
