@@ -85,9 +85,9 @@ Scrum · Git workflow with PRs and issues · GitHub Actions release automation �
 ```
 
 <!-- projects:start -->
+- **chat-archive-tui**: Browse exported chat logs from your terminal, including WhatsApp Archive Viewer's own export format.
 - **Our Secrets**: Messaging for exactly two paired Android phones, end-to-end encrypted and routed only over Tor.
 - **IntertwinedRoots**: A family tree site where privacy comes first. Build your tree and link it to a shared world tree.
-- **chat-archive-tui**: Browse exported chat logs from your terminal, including WhatsApp Archive Viewer's own export format.
 - **[Cropsmith](https://cropsmith.vercel.app/)**: Crops images right in your browser, with no account and no server. Nothing gets uploaded.
 - **WhatsApp Archive Downloader**: Android app that saves WhatsApp chat exports to a folder you pick, ready to open on your PC.
 - **ROM Manager**: Finds newer versions of your ROMs and romhacks, and tells you if updating would break your save.
